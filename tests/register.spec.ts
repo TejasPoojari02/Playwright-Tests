@@ -32,6 +32,8 @@ test('Register', async ({ page }) => {
   await page.locator('#firstpassword').fill('abcd');
   await page.locator('#secondpassword').fill('abcd');
 
+  await page.setInputFiles('input[type=file]',"D:/Playwright/test-data/test.pdf");
+
   await page.getByRole('button',{name:"Submit"}).click();
 
 
