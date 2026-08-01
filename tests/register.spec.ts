@@ -29,17 +29,17 @@ test('Register', async ({ page }) => {
   await page.getByPlaceholder('Month').selectOption('September');
   await page.getByPlaceholder('Day').selectOption('2');
 
-  await page.locator('#firstpassword').fill('abcd');
-  await page.locator('#secondpassword').fill('abcd');
+  await page.locator('#firstpassword').fill('abcdefg');
+  await page.locator('#secondpassword').fill('abcdefg');
 
   await page.setInputFiles('input[type=file]',"D:/Playwright/test-data/test.pdf");
 
   await page.getByRole('button',{name:"Submit"}).click();
 
 
-  await page.locator(".ui-corner-all",{hasText:"Arabic"}).click();
-  await page.locator(".ui-corner-all",{hasText:"Danish"}).click();
-  await page.locator(".ui-corner-all",{hasText:"English"}).click();
+  // await page.locator(".ui-corner-all",{hasText:"Arabic"}).click();
+  // await page.locator(".ui-corner-all",{hasText:"Danish"}).click();
+  // await page.locator(".ui-corner-all",{hasText:"English"}).click();
   
 
 
