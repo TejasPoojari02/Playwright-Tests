@@ -29,8 +29,8 @@ test('Register', async ({ page }) => {
   await page.getByPlaceholder('Month').selectOption('September');
   await page.getByPlaceholder('Day').selectOption('2');
 
-  await page.locator('#firstpassword').fill('abcd');
-  await page.locator('#secondpassword').fill('abcd');
+  await page.locator('#firstpassword').fill('abcdefg');
+  await page.locator('#secondpassword').fill('abcdefg');
 
   await page.setInputFiles('input[type=file]',"D:/Playwright/test-data/test.pdf");
 
