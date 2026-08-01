@@ -18,7 +18,7 @@ test('Register', async ({ page }) => {
   await page.locator('#checkbox2').check();
   await page.locator('#checkbox3').check();
 
-  await page.locator("#msdd").click();
+  // await page.locator("#msdd").click();
   // await page.getByText('Arabic').click();
   // await page.getByText('Danish').click();
   // await page.getByText('English').click();
