@@ -11,8 +11,7 @@ test('Register', async ({ page }) => {
   await page.locator('#userEmail').fill(student.email);
   await page.getByRole('radio',{name: student.gender,exact:true}).check();
 //   await page.getByLabel('Male').check();
-//   await page.locator('#gender-radio-1').check();
-
+  
   await page.locator('#userNumber').fill(student.mobile);
   await page.locator('#dateOfBirthInput').fill(student.dob);
 
