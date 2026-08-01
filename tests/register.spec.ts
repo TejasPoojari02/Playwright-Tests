@@ -37,9 +37,9 @@ test('Register', async ({ page }) => {
   await page.getByRole('button',{name:"Submit"}).click();
 
 
-  // await page.locator(".ui-corner-all",{hasText:"Arabic"}).click();
-  // await page.locator(".ui-corner-all",{hasText:"Danish"}).click();
-  // await page.locator(".ui-corner-all",{hasText:"English"}).click();
+  await page.locator(".ui-corner-all",{hasText:"Arabic"}).click();
+  await page.locator(".ui-corner-all",{hasText:"Danish"}).click();
+  await page.locator(".ui-corner-all",{hasText:"English"}).click();
   
 
 
