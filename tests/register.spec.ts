@@ -31,8 +31,8 @@ test('Register', async ({ page }) => {
   await page.getByPlaceholder('Month').selectOption('September');
   await page.getByPlaceholder('Day').selectOption('2');
 
-  await page.locator('#firstpassword').fill('abc');
-  await page.locator('#secondpassword').fill('abc');
+  await page.locator('#firstpassword').fill('abcefg');
+  await page.locator('#secondpassword').fill('abcefg');
 
   // Use repository-relative path for the uploaded file so CI runners can find it
   const filePath = path.join(process.cwd(), 'test-data', 'test.pdf');
